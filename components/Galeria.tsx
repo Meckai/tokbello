@@ -20,7 +20,7 @@ export default function Galeria() {
           />
         </Reveal>
 
-        <div className="mt-12 grid gap-10 lg:grid-cols-2">
+        <div className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-2">
           <Reveal>
             <GalleryBlock
               title="Cabelos"
