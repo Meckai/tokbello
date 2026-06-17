@@ -39,6 +39,19 @@ html {
   animation: scroll 50s linear infinite;
 }
 
+@keyframes scroll-reverse {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-scroll-reverse {
+  animation: scroll-reverse 50s linear infinite;
+}
+
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
 }

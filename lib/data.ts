@@ -26,20 +26,18 @@ export const SELOS = [
 ];
 
 export type ServiceCard = {
-  icon: string;
   title: string;
   items: string[];
-  image?: string;
+  image: string;
 };
 
 export const SERVICES: ServiceCard[] = [
   {
-    icon: "✂️",
     title: "Cortes",
     items: ["Cortes femininos", "Cortes masculinos"],
+    image: "/images/cabelos/IMG_20231025_154825849.webp",
   },
   {
-    icon: "💇",
     title: "Tratamentos",
     items: [
       "Hidratação",
@@ -47,19 +45,19 @@ export const SERVICES: ServiceCard[] = [
       "Botox",
       "Tratamento p/ cabelo cacheado",
     ],
+    image: "/images/tratamentos.png",
   },
   {
-    icon: "🎨",
     title: "Coloração",
     items: ["Colorações", "Mechas", "Cores fantasia", "Escova"],
+    image: "/images/cabelos/IMG-20200722-WA0059.webp",
   },
   {
-    icon: "💅",
     title: "Mãos & Pés",
     items: ["Pé e mão", "Spa dos pés", "Ofurô dos pés"],
+    image: "/images/unhas/IMG_20231222_123808718.webp",
   },
   {
-    icon: "💆",
     title: "Estética & Bem-estar",
     items: [
       "Massagem relaxante",
@@ -68,9 +66,9 @@ export const SERVICES: ServiceCard[] = [
       "Limpeza de pele",
       "Depilação",
     ],
+    image: "/images/massagem.png",
   },
   {
-    icon: "✨",
     title: "Finalização",
     items: ["Mega hair", "Penteados", "Maquiagem"],
     image: "/images/make.jpg",
@@ -152,8 +150,6 @@ export const TESTIMONIALS: Testimonial[] = [
 ];
 
 export const HORARIOS = [
-  { dia: "Segunda a Quarta", horario: "08:30 – 19:00" },
-  { dia: "Quinta", horario: "08:00 – 19:00" },
-  { dia: "Sexta e Sábado", horario: "08:30 – 19:00" },
+  { dia: "Segunda a Sábado", horario: "08:30 – 19:00" },
   { dia: "Domingo", horario: "Fechado" },
 ];

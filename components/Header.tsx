@@ -1,15 +1,31 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import { NAV_LINKS } from "@/lib/data";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 20);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-40 bg-black/80 backdrop-blur-md border-b border-gold/20">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 sm:px-6">
+    <header
+      className={`fixed top-0 left-0 right-0 z-40 border-b border-gold/20 backdrop-blur-md transition-colors ${
+        scrolled ? "bg-black/95" : "bg-black/80"
+      }`}
+    >
+      <div
+        className={`mx-auto flex max-w-6xl items-center justify-between px-4 transition-all sm:px-6 ${
+          scrolled ? "py-1.5" : "py-2"
+        }`}
+      >
         <a href="#top" className="flex items-center gap-2">
           <Image
             src="/images/logo.png"
